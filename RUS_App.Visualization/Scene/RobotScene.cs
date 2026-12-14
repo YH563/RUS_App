@@ -27,8 +27,9 @@ public sealed class RobotScene : IDisposable
     /// <summary>资源根目录名 —— 与 csproj 里 <c>Assets\**</c> 的复制规则一致。</summary>
     private const string AssetsFolder = "Assets";
 
-    /// <summary>首选模型：真机 6 轴机械臂（带完整关节树与 STL mesh）。</summary>
-    private const string DefaultModelRelativePath = "Models/fairino3_v6/fairino3_v6.urdf";
+    /// <summary>首选模型：真机 6 轴机械臂 + 末端负载（带完整关节树与 STL mesh）。
+    /// 想看纯手臂效果时，把路径改回 <c>Models/fairino3_v6/fairino3_v6.urdf</c>。</summary>
+    private const string DefaultModelRelativePath = "Models/fairino3_v6/fairino3_v6_with_tool.urdf";
 
     /// <summary>首选模型缺失时的兜底：只用 URDF 内置几何体，保证「任何 checkout 都能看到东西」。</summary>
     private const string FallbackModelRelativePath = "Models/primitives.urdf";
