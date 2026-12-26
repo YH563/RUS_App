@@ -460,12 +460,13 @@
   </joint>
 
   <!-- 末端负载（探头 + 两块夹板，拧在法兰上）：法兰圈中心 = wrist3_link + 0.0938 z；
-       质量/质心来自 CAD URDF 模型下的载荷辨识（1.68 kg，≤3 kg 额定负载）。 -->
+       质量/质心来自 2026-12-23 长保持 A/B（m=1.007 kg 秤值固定，c=[-49.6,+5.3,+127.5] mm；
+       残差 RMS 0.56 Nm，c 不确定度约 30 mm）；惯量按旧值按质量比缩放近似。 -->
   <link name="tool_link">
     <inertial>
-      <origin xyz="0.032 -0.0439 0.0699" rpy="0 0 0" />
-      <mass value="1.6802" />
-      <inertia ixx="0.00396" ixy="0" ixz="0" iyy="0.00396" iyz="0" izz="0.000756" />
+      <origin xyz="-0.0496 0.0053 0.1275" rpy="0 0 0" />
+      <mass value="1.007" />
+      <inertia ixx="0.002373" ixy="0" ixz="0" iyy="0.002373" iyz="0" izz="0.000453" />
     </inertial>
     <visual>
       <origin xyz="0 0 0.06" rpy="0 0 0" />
